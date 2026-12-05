@@ -152,10 +152,10 @@ title: Home
       <h2 id="certifications-title">Selected <span>certifications.</span></h2>
     </div>
     <ul class="certification-list">
-      <li><a href="https://www.netacad.com/certificates/?issuanceId=70d663be-993f-4c68-987d-814608152cb4" target="_blank" rel="noopener noreferrer">Cisco Data Analytics Essentials</a></li>
-      <li><a href="https://www.netacad.com/certificates/?issuanceId=a1c64165-0f01-47ca-900e-2c28c32a68e9" target="_blank" rel="noopener noreferrer">Cisco Introduction to Data Science</a></li>
-      <li><a href="https://www.netacad.com/certificates/?issuanceId=2fa852e4-5023-409c-9312-8ab2e957c858" target="_blank" rel="noopener noreferrer">Linux Unhatched</a></li>
-      <li><a href="https://www.udemy.com/certificate/UC-f4bf48a3-fbab-4eca-a41e-bdbe010f5418/" target="_blank" rel="noopener noreferrer">The Complete 2024 Web Development Bootcamp</a></li>
+      <li><a href="certificate_imgs/data_analytics_essentials.png" target="_blank" rel="noopener noreferrer">Cisco Data Analytics Essentials</a></li>
+      <li><a href="certificate_imgs/intro_to_data_science.png" target="_blank" rel="noopener noreferrer">Cisco Introduction to Data Science</a></li>
+      <li><a href="certificate_imgs/linux_unhatched.png" target="_blank" rel="noopener noreferrer">Linux Unhatched</a></li>
+      <li><a href="certificate_imgs/complete_2024_web_development_bootcamp.png" target="_blank" rel="noopener noreferrer">The Complete 2024 Web Development Bootcamp</a></li>
     </ul>
   </section>
 
